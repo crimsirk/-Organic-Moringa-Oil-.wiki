@@ -1,0 +1,2 @@
+[1 oz. King Moringa seed oil has high oleic content. It is nondrying and has antibiotic and anti-inflammatory properties. A natural moisturizer, the oil may be used to cure rashes and itching. Only a small portion is enough to make all the difference and it is absorbed quickly into the body.]
+(http://www.elkingmoringa.com/collections/oils/products/moringa-oil)
