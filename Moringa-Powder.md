@@ -1,0 +1,1 @@
+[The El King Moringa Oleifera Powder is made of essential vitamins, minerals and amino acids that are important for you and your skin to remain healthy and glowing.](http://www.elkingmoringa.com/collections/powder)
