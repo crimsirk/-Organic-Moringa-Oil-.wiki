@@ -1,0 +1,1 @@
+[The El King Moringa Oleifera Soap is an effective cleanser and the leaves the skin neat and tidy. The Moringa Oleifera Soaps are rich in protein A, B and C.](http://www.elkingmoringa.com/collections/soaps)
