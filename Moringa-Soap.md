@@ -1,0 +1,1 @@
+[A rich blend of 100% pure Moringa Powder and cold press Moringa Oil, the soap form of the product makes an effective cleanser and leaves the skin feeling wonderfully fresh. King Moringa Oil is a light oil that spreads and absorbs quickly and easily into the skin.](http://www.elkingmoringa.com/collections/soaps/products/moringa-soap)
