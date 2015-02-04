@@ -1,0 +1,1 @@
+[40 Tea Bags. Moringa Tea contains a vast array of nutrients and minerals delivering pure, all natural, bio-available nutrition in every serving. el King Moringa Tea is enjoyed either as a hot or iced tea, providing exceptional nutritional value. ](http://www.elkingmoringa.com/collections/teas/products/moringa-teas)
